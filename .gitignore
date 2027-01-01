@@ -3,3 +3,19 @@ __pycache__/
 *.py[cod]
 .env
 .ipynb_checkpoints/
+
+# Client data and generated data artifacts (never commit)
+*.zip
+data/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.csv
+
+
+# Generated reports (do not publish client findings)
+reports/
+
+# Python cache
+__pycache__/
+*.py[cod]
