@@ -1,4 +1,4 @@
-.venv/
+﻿.venv/
 __pycache__/
 *.py[cod]
 .env
@@ -12,10 +12,11 @@ data/
 *.parquet
 *.csv
 
-
 # Generated reports (do not publish client findings)
 reports/
-
+!reports/
+reports/*
+!reports/monthly_load_log.csv
 # Python cache
 __pycache__/
 *.py[cod]
